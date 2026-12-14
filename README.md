@@ -1,8 +1,8 @@
 # 🎣 Nine Ripples at the Reed Gate
 
-![make.fun bounty](https://make.fun/badge/best-fishing-game-20261213-1200.svg)
-![rank](https://make.fun/badge/best-fishing-game-20261213-1200/arrafi97/makefun-fishing-game/rank.svg)
-![reward](https://make.fun/badge/best-fishing-game-20261213-1200/arrafi97/makefun-fishing-game/reward.svg)
+[![make.fun bounty](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/arrafi97/makefun-fishing-game/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/arrafi97/makefun-fishing-game/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
 
 Entry for the make.fun bounty **Make the best fishing game**:
 https://make.fun/bounty/best-fishing-game-20261213-1200
